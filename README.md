@@ -54,6 +54,8 @@ You can literally just replace one service and stop there. No need to make it a 
 
 ## Google replacements
 
+Looking for another option? [Altworthy](https://altworthy.com/alternatives/gmail) lets you compare Gmail replacements and check who owns each service.
+
 | Google thing | alternatives |
 |---|---|
 | Chrome | [Firefox](https://www.mozilla.org/firefox/), [LibreWolf](https://librewolf.net/), [Mullvad Browser](https://mullvad.net/browser) |
